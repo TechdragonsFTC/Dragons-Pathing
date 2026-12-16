@@ -43,7 +43,6 @@ public class LQRTuner extends OpMode {
 
         follower.update();
 
-        follower.update();
         if (caso == 1) {
             follower.followPath(path1, telemetry);
             if (!follower.followerIsBusy()) {
